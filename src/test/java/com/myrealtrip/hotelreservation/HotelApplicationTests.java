@@ -1,4 +1,4 @@
-package com.myrealtrip.hotel;
+package com.myrealtrip.hotelreservation;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
